@@ -1,0 +1,176 @@
+/* Général */
+body{
+    font-family: 'Roboto', sans-serif;
+    background:#f5f5f5;
+    margin:0;
+    padding:0;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:0 auto;
+}
+
+/* Header */
+header{
+    background:#1e1e2f;
+    color:#fff;
+    padding:15px 0;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+header .logo{
+    display:inline-block;
+    font-size:26px;
+    font-weight:700;
+}
+
+header nav{
+    float:right;
+}
+
+header nav a{
+    color:#fff;
+    margin-left:25px;
+    text-decoration:none;
+    font-weight:500;
+    transition: color 0.3s;
+}
+
+header nav a:hover{
+    color:#f39c12;
+}
+
+/* Footer */
+footer{
+    background:#1e1e2f;
+    color:#fff;
+    padding:20px 0;
+    text-align:center;
+    margin-top:50px;
+    font-size:14px;
+}
+
+footer a{
+    color:#f39c12;
+    text-decoration:none;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+/* Produits */
+h1{
+    text-align:center;
+    margin-top:30px;
+}
+
+.grid{
+    
+    display: flex;            /* on change de grid à flex pour centrage vertical simple */
+    flex-wrap: wrap;          /* pour que les cartes se mettent sur plusieurs lignes si nécessaire */
+    justify-content: center;  /* centrer horizontalement */
+    align-items: center;      /* centrer verticalement */
+    gap: 25px;
+}
+
+.card{
+    background:#fff;
+    padding:15px;
+    border-radius:12px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.1);
+    text-align:center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.card h3{
+    margin:10px 0 5px;
+    font-size:18px;
+}
+
+.card p{
+    color:#666;
+    font-size:14px;
+}
+
+.card strong{
+    display:block;
+    margin:10px 0;
+    font-size:18px;
+    color:#1e1e2f;
+}
+
+.btn.primary{
+    display:inline-block;
+    background:#f39c12;
+    color:#fff;
+    padding:8px 15px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:500;
+    transition: background 0.3s;
+}
+
+.btn.primary:hover{
+    background:#e67e22;
+}
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    transition: color 0.5s, transform 0.5s, text-shadow 0.5s;
+}
+
+/* Animation de pulsation (zoom léger) */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        text-shadow: 0 0 5px #fff;
+    }
+    50% {
+        transform: scale(1.1);
+        text-shadow: 0 0 15px #fff;
+    }
+}
+.grid {
+    
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, max-content));
+    gap: 25px;
+    margin-top: 30px;
+    justify-content: center; /* centre horizontalement les cartes */
+}
+
+.quran-kufi {
+    font-family: 'Lateef', sans-serif;  /* Police arabe */
+    font-size: 2rem;
+    text-align: center;
+    margin: 20px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
